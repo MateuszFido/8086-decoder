@@ -1,6 +1,8 @@
-# Binary to assembly instruction decoder for the 8086 architecture 
+# 8086 instruction decoder
 
 This is a simple 8086 decoder that can decode the instructions of the 8086 Intel family of CPUs from binary files.
+
+Implemented as per [the instruction set from Internet Archive](https://docs.google.com/file/d/0B9rh9tVI0J5mNWUxNjlmYmEtZDcxOS00MGQxLThlN2EtNjJmOTI0ZGUwNmI0/edit?pli=1&resourcekey=0-RZZt1hJMnjAIcud6eTf-pQ).
 
 Written as part of the [**Performance-Aware Programming** course by Casey Muratori](https://github.com/cmuratori/computer_enhance/tree/main).
 
